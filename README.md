@@ -1,15 +1,26 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
-  <img src="banner-light.png" alt="Abdul Waheed, Shopify app developer" width="100%">
+  <img src="banner-light.png" alt="Abdul Waheed, Senior Shopify App Developer" width="100%">
 </picture>
 
-I build **Shopify apps** end to end: the Laravel or Rust backend, the React and Polaris admin, the storefront widgets and extensions, and the App Store submission. My apps help merchants sell on **TikTok Shop** and make their stores **accessible and compliant**.
+### I build Shopify apps that merchants install, keep, and pay for.
+
+For **7+ years** I've been shipping software end to end, and today I focus on the Shopify ecosystem: the backend, the embedded admin, the storefront, the extensions and the App Store review. My own apps help merchants **sell on TikTok Shop** and **make their stores accessible and compliant**.
 
 <p>
-  <a href="https://optimaconnector.com"><img src="https://img.shields.io/badge/Website-optimaconnector.com-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <img src="https://img.shields.io/badge/Based_in-Pakistan-111827?style=flat-square" alt="Based in Pakistan">
-  <img src="https://img.shields.io/badge/Available_for-Shopify_app_projects-22C55E?style=flat-square" alt="Available for Shopify app projects">
+  <a href="#-work-with-me"><img src="https://img.shields.io/badge/Hire_me-Shopify_app_projects-22C55E?style=for-the-badge" alt="Hire me for Shopify app projects"></a>
+  <a href="https://github.com/Dev-Waheed/laravel-shopkit"><img src="https://img.shields.io/badge/Open_source-ShopKit-F59E0B?style=for-the-badge" alt="ShopKit on GitHub"></a>
+  <a href="https://optimaconnector.com"><img src="https://img.shields.io/badge/Website-optimaconnector.com-111827?style=for-the-badge" alt="optimaconnector.com"></a>
 </p>
+
+<table>
+  <tr>
+    <td align="center" width="25%"><h3>7+ years</h3><sub>building production software</sub></td>
+    <td align="center" width="25%"><h3>Live on the<br>App Store</h3><sub>Optima TikTok Shop</sub></td>
+    <td align="center" width="25%"><h3>End to end</h3><sub>idea → build → App Store approval</sub></td>
+    <td align="center" width="25%"><h3>Open source</h3><sub>author of ShopKit</sub></td>
+  </tr>
+</table>
 
 ## 🛍️ Apps I've built
 
@@ -20,14 +31,29 @@ I build **Shopify apps** end to end: the Laravel or Rust backend, the React and 
 | **Accessify** | A suite of accessibility and compliance apps: accessibility widget, cookie consent, age gate, terms checkbox, EU withdrawal and image alt text. |
 | **Raya** | Accessibility, privacy and compliance for Shopify stores. |
 
-## 🧰 Open source
+## ⭐ Featured open source: ShopKit
 
-| Project | What it is |
+<p><a href="https://github.com/Dev-Waheed/laravel-shopkit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/auth-dark.png"><img src="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/auth-light.png" width="56" alt="Authentication" title="Authentication"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/tokens-dark.png"><img src="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/tokens-light.png" width="56" alt="Expiring tokens" title="Expiring tokens"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/webhooks-dark.png"><img src="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/webhooks-light.png" width="56" alt="Webhooks" title="Webhooks"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/billing-dark.png"><img src="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/billing-light.png" width="56" alt="Billing" title="Billing"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/extensions-dark.png"><img src="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/extensions-light.png" width="56" alt="Extensions" title="Extensions"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/testing-dark.png"><img src="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/testing-light.png" width="56" alt="Testing" title="Testing"></picture></a></p>
+
+**[ShopKit](https://github.com/Dev-Waheed/laravel-shopkit)** is the Shopify app toolkit for **Laravel Rust**: session-token auth, self-refreshing expiring tokens, verified webhooks, billing, and the backend for every extension type, with a test suite that covers every known class of Shopify auth bug. If you build Shopify apps, a ⭐ on the repo helps others find it.
+
+## 🤝 Work with me
+
+**I'm taking on new Shopify app projects.** Typical work:
+
+| Service | What it covers |
 | :-- | :-- |
-| **[ShopKit](https://github.com/Dev-Waheed/laravel-shopkit)** <sub>launching soon</sub> | Build Shopify apps in Rust: auth, expiring tokens, webhooks, billing and every extension type for Laravel Rust. |
-| **[Accessify Universal Widget](https://github.com/Dev-Waheed/Dev-Waheed-Accessify-Universal-Widget)** | A React accessibility widget you can drop into any site. |
+| 🚀 **New apps** | Public or custom apps, from idea to Shopify App Store approval |
+| 🧩 **Extensions** | Theme app extensions, checkout and customer account UI, POS, web pixels, Flow and Functions |
+| 🔗 **Integrations** | Marketplaces such as TikTok Shop, ERPs, and third-party APIs |
+| ♿ **Accessibility & compliance** | WCAG, cookie consent, age verification, EU withdrawal rules |
+| 🛠️ **Rescues & upgrades** | Auth loops, failing webhooks, billing bugs, slow apps, and the move to expiring tokens |
 
-## ⚙️ What I work with
+**What you get:** one senior developer who owns the whole app, code your team can maintain, and an app built around Shopify's review requirements from day one.
+
+👉 **[Get in touch through optimaconnector.com](https://optimaconnector.com)**, or open an issue on any of my public repositories.
+
+## ⚙️ Stack
 
 <p>
   <img src="https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="Shopify">
@@ -43,14 +69,10 @@ I build **Shopify apps** end to end: the Laravel or Rust backend, the React and 
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
 </p>
 
-## 🤝 Work with me
+## 🔭 Right now
 
-I take on Shopify app work of any size:
+- Building **ShopKit** and following **Laravel Rust** closely
+- Shipping new features for **Optima TikTok Shop** and my accessibility apps
+- Open to **Shopify app projects**: [get in touch](https://optimaconnector.com)
 
-- **Custom and public apps**, from idea to Shopify App Store approval
-- **Extensions:** theme app extensions, checkout and customer account UI, POS, web pixels, Flow and Functions
-- **Integrations** with marketplaces such as TikTok Shop
-- **Accessibility and compliance** (WCAG, cookie consent, age verification, EU rules)
-- **Rescues:** fixing auth loops, webhook failures, billing issues and the move to expiring tokens
-
-Get in touch through [optimaconnector.com](https://optimaconnector.com).
+<sub>If something here helps you, follow along for Shopify, Laravel and Rust work as it ships.</sub>
