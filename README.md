@@ -8,7 +8,7 @@
 For **7+ years** I've been shipping software end to end, and today I focus on the Shopify ecosystem: the backend, the embedded admin, the storefront, the extensions and the App Store review. My own apps help merchants **sell on TikTok Shop** and **make their stores accessible and compliant**.
 
 <p>
-  <a href="#-work-with-me"><img src="https://img.shields.io/badge/Hire_me-Shopify_app_projects-22C55E?style=for-the-badge" alt="Hire me for Shopify app projects"></a>
+  <a href="https://www.linkedin.com/in/abdul-waheed-dev"><img src="https://img.shields.io/badge/Hire_me-on_LinkedIn-22C55E?style=for-the-badge&logo=linkedin&logoColor=white" alt="Hire me on LinkedIn"></a>
   <a href="https://github.com/Dev-Waheed/laravel-shopkit"><img src="https://img.shields.io/badge/Open_source-ShopKit-F59E0B?style=for-the-badge" alt="ShopKit on GitHub"></a>
   <a href="https://optimaconnector.com"><img src="https://img.shields.io/badge/Website-optimaconnector.com-111827?style=for-the-badge" alt="optimaconnector.com"></a>
 </p>
@@ -51,7 +51,7 @@ For **7+ years** I've been shipping software end to end, and today I focus on th
 
 **What you get:** one senior developer who owns the whole app, code your team can maintain, and an app built around Shopify's review requirements from day one.
 
-👉 **[Get in touch through optimaconnector.com](https://optimaconnector.com)**, or open an issue on any of my public repositories.
+👉 **[Message me on LinkedIn](https://www.linkedin.com/in/abdul-waheed-dev)** with a line about your app, or reach me through [optimaconnector.com](https://optimaconnector.com).
 
 ## ⚙️ Stack
 
@@ -73,6 +73,6 @@ For **7+ years** I've been shipping software end to end, and today I focus on th
 
 - Building **ShopKit** and following **Laravel Rust** closely
 - Shipping new features for **Optima TikTok Shop** and my accessibility apps
-- Open to **Shopify app projects**: [get in touch](https://optimaconnector.com)
+- Open to **Shopify app projects**: [message me on LinkedIn](https://www.linkedin.com/in/abdul-waheed-dev)
 
 <sub>If something here helps you, follow along for Shopify, Laravel and Rust work as it ships.</sub>
