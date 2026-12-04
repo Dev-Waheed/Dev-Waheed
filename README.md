@@ -27,7 +27,6 @@ For **7+ years** I've been shipping software end to end, and today I focus on th
 | App | What it does |
 | :-- | :-- |
 | **[Optima TikTok Shop](https://optimaconnector.com)** | Connects Shopify stores with TikTok Shop. Live on the Shopify App Store. |
-| **[Isonomy](https://isonomy.app)** | Web accessibility for Shopify stores. |
 | **Accessify** | A suite of accessibility and compliance apps: accessibility widget, cookie consent, age gate, terms checkbox, EU withdrawal and image alt text. |
 | **Raya** | Accessibility, privacy and compliance for Shopify stores. |
 
