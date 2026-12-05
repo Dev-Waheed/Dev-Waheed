@@ -1,60 +1,68 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
-  <img src="banner-light.png" alt="Abdul Waheed, Senior Product Engineer building commerce apps for Shopify, Wix and WordPress" width="100%">
+  <img src="banner-light.png" alt="Abdul Waheed, Senior Product Engineer: developer, founder, product engineer" width="100%">
 </picture>
 
-### I build and scale commerce apps, from the first commit to paying merchants.
+### I take products from a raw idea to a scaled app, and I do every part myself.
 
-I'm a **senior product engineer with 7+ years** in software. I own products end to end: what to build, the architecture, the code, the launch, and the metrics after it. My apps run on **Shopify, Wix, WordPress** and on **any website** through universal widgets, and they help merchants **sell on TikTok Shop** and **meet accessibility law**.
+**Developer → founder → product engineer, 7+ years.** I've hunted ideas, researched markets, designed the UI, built the code, launched on app stores, optimized the listings, and scaled the apps afterwards. Running my own app business, I went up against competitors with teams **50 to 100 times larger**, and held my own. I care about the small details, and my goal is always the same: **solve a real problem for real users**.
 
 <p>
-  <a href="https://www.linkedin.com/in/abdul-waheed-dev"><img src="https://img.shields.io/badge/Open_to-Roles_%26_partnerships-22C55E?style=for-the-badge&logo=linkedin&logoColor=white" alt="Open to roles and partnerships, message me on LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/abdul-waheed-dev"><img src="https://img.shields.io/badge/Open_to-Remote_roles_%26_partnerships-22C55E?style=for-the-badge&logo=linkedin&logoColor=white" alt="Open to remote roles and partnerships, message me on LinkedIn"></a>
+  <a href="https://apps.shopify.com/accessify-web-accessibility"><img src="https://img.shields.io/badge/Accessify-5.0★_on_Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" alt="Accessify, rated 5.0 on the Shopify App Store"></a>
   <a href="https://github.com/Dev-Waheed/laravel-shopkit"><img src="https://img.shields.io/badge/Open_source-ShopKit-F59E0B?style=for-the-badge" alt="ShopKit on GitHub"></a>
-  <a href="https://isonomy.app"><img src="https://img.shields.io/badge/Product-Isonomy-2563EB?style=for-the-badge" alt="Isonomy"></a>
 </p>
 
 <table>
   <tr>
     <td align="center" width="25%"><h3>7+ years</h3><sub>building production software</sub></td>
-    <td align="center" width="25%"><h3>3 platforms</h3><sub>Shopify · Wix · WordPress<br>plus any website</sub></td>
-    <td align="center" width="25%"><h3>Live on the<br>App Store</h3><sub>Optima TikTok Shop</sub></td>
-    <td align="center" width="25%"><h3>Open source</h3><sub>author of ShopKit</sub></td>
+    <td align="center" width="25%"><h3>Founder</h3><sub>ran my own app business,<br>idea to revenue</sub></td>
+    <td align="center" width="25%"><h3>5.0 ★</h3><sub>Accessify on the<br>Shopify App Store</sub></td>
+    <td align="center" width="25%"><h3>AppSumo</h3><sub>Accessify picked for<br>AppSumo Launchpad</sub></td>
   </tr>
 </table>
 
-## 🧭 What I do best
+## 🔁 How I work: idea to scale
 
-| Area | What that means |
-| :-- | :-- |
-| 🧠 **Product engineering** | Turn a merchant problem into a shipped product: scope, UX, pricing, onboarding and the metrics that show it works |
-| 📈 **Scaling apps** | Keep apps fast and correct as installs grow: queues and webhooks at volume, API rate limits, background sync, billing and upgrades |
-| 🛒 **Commerce platforms** | Shopify apps and extensions, Wix apps, WordPress and WooCommerce plugins, and universal widgets for any site |
-| ♿ **Accessibility & compliance** | WCAG 2.1 AA work for stores under the European Accessibility Act: audits, fixes, consent, age gates, EU withdrawal |
-| 🤖 **AI features** | LLM-powered features inside products (Gemini and similar APIs), and hands-on with Shopify's new agentic commerce APIs |
+<table>
+  <tr>
+    <td align="center" width="20%">🔎<br><b>Research</b><br><sub>idea hunting, market gaps, competitor teardown</sub></td>
+    <td align="center" width="20%">🎨<br><b>Design</b><br><sub>UX flows and pixel-level UI</sub></td>
+    <td align="center" width="20%">🛠️<br><b>Build</b><br><sub>backend, admin, storefront and extensions</sub></td>
+    <td align="center" width="20%">🚀<br><b>Launch & ASO</b><br><sub>app store listings, reviews, pricing</sub></td>
+    <td align="center" width="20%">📈<br><b>Scale</b><br><sub>performance, sync at volume, retention</sub></td>
+  </tr>
+</table>
 
 ## 🛍️ Products I've built
 
-| Product | Platforms | What it does |
+| Product | Where it lives | What it does |
 | :-- | :-- | :-- |
-| **[Isonomy](https://isonomy.app)** | Web, Shopify | Web accessibility for online stores, backed by manual accessibility audits and hands-on help |
-| **[Optima TikTok Shop](https://optimaconnector.com)** | Shopify | Connects Shopify stores with TikTok Shop. Live on the Shopify App Store |
-| **Accessify** | Shopify, any website | A suite of accessibility and compliance apps: accessibility widget, cookie consent, age gate, terms checkbox, EU withdrawal and image alt text |
+| **[Accessify](https://accessify.app)** | [Shopify App Store](https://apps.shopify.com/accessify-web-accessibility) (5.0 ★) · [Wix App Market](https://www.wix.com/app-market/accessify) · [AppSumo](https://appsumo.com/products/accessify-web-accessibility/) · any website | AI accessibility widget for WCAG, ADA and EAA, plus a suite of compliance apps: cookie consent, age gate, terms checkbox, EU withdrawal and image alt text |
+| **[Optima TikTok Shop](https://optimaconnector.com)** | Shopify App Store | Connects Shopify stores with TikTok Shop |
 | **Raya** | Shopify | Accessibility, privacy and compliance for Shopify stores |
-| **[ShopKit](https://github.com/Dev-Waheed/laravel-shopkit)** | Open source, Rust | The Shopify app toolkit for Laravel Rust: auth, expiring tokens, webhooks, billing and every extension type |
+| **[ShopKit](https://github.com/Dev-Waheed/laravel-shopkit)** | Open source | The Shopify app toolkit for Laravel Rust: auth, expiring tokens, webhooks, billing and every extension type |
 
-<p><a href="https://github.com/Dev-Waheed/laravel-shopkit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/auth-dark.png"><img src="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/auth-light.png" width="48" alt="Authentication" title="Authentication"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/tokens-dark.png"><img src="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/tokens-light.png" width="48" alt="Expiring tokens" title="Expiring tokens"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/webhooks-dark.png"><img src="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/webhooks-light.png" width="48" alt="Webhooks" title="Webhooks"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/billing-dark.png"><img src="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/billing-light.png" width="48" alt="Billing" title="Billing"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/extensions-dark.png"><img src="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/extensions-light.png" width="48" alt="Extensions" title="Extensions"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/testing-dark.png"><img src="https://raw.githubusercontent.com/Dev-Waheed/laravel-shopkit/main/assets/icons/testing-light.png" width="48" alt="Testing" title="Testing"></picture></a></p>
+## 🧭 What I bring to a team
 
-<sub>If you build Shopify apps, a ⭐ on ShopKit helps others find it.</sub>
+| Strength | What that means |
+| :-- | :-- |
+| 🧠 **Product ownership** | I decide what's worth building with evidence: research, user feedback, and the numbers after launch |
+| 🎨 **Design + engineering in one person** | No hand-off gap between the mockup and the shipped screen; I sweat the small details |
+| 🛒 **Commerce platforms** | Shopify apps and extensions, Wix apps, WordPress and WooCommerce plugins, and universal widgets for any site |
+| 📈 **Growth & ASO** | App store listings, keywords, screenshots, reviews and pricing that turn installs into paying merchants |
+| ⚙️ **Scaling** | Queues and webhooks at volume, API rate limits, background sync, billing and the move to expiring tokens |
+| ♿ **Accessibility & compliance** | WCAG 2.1 AA, ADA and the European Accessibility Act, built into products rather than bolted on |
 
 ## 🤝 Open to
 
 | Type | Details |
 | :-- | :-- |
-| 💼 **Full-time remote roles** | Senior / Staff Product Engineer, Senior Full-Stack Engineer (Laravel · React · TypeScript), Integrations or Ecommerce Platform Engineer, founding engineer at a commerce SaaS |
-| 🧩 **Partnerships** | Agencies that need an app team, app co-builds and revenue-share products, accessibility and compliance partners, platform partner programs |
-| 🛠️ **Selected projects** | New Shopify, Wix or WordPress apps, extensions, marketplace integrations, and rescues: auth loops, failing webhooks, billing bugs, slow apps, the move to expiring tokens |
+| 💼 **Remote roles** | Senior / Founding Product Engineer, Senior Full-Stack Engineer (Laravel · React · TypeScript), Ecommerce Platform or Integrations Engineer. Teams in the **US, Canada, Australia, Germany and the Middle East** (UTC+5 overlaps with Gulf and EU working hours) |
+| 🧩 **Partnerships** | Agencies that need an app partner, co-built and revenue-share products, and app businesses that need a product engineer who can own the whole thing |
+| 🛍️ **Store owners & agencies** | Custom Shopify, Wix or WordPress apps, integrations, accessibility compliance, and rescues of slow or broken apps |
 
-👉 **[Message me on LinkedIn](https://www.linkedin.com/in/abdul-waheed-dev)** with a line about the role, the partnership or your app.
+👉 **[Message me on LinkedIn](https://www.linkedin.com/in/abdul-waheed-dev)** with a line about the role, the partnership or your store.
 
 ## ⚙️ Stack
 
@@ -77,8 +85,8 @@ I'm a **senior product engineer with 7+ years** in software. I own products end 
 
 ## 🔭 Right now
 
-- Growing **Isonomy** and **Optima TikTok Shop**
+- Growing **Accessify** across Shopify, Wix and AppSumo
 - Building **ShopKit** and following **Laravel Rust** closely
 - Exploring **agentic commerce**: making stores and apps work with AI shopping agents
 
-<sub>Follow along for commerce apps, accessibility and Laravel / Rust work as it ships.</sub>
+<sub>Follow along for commerce apps, product engineering and Laravel / Rust work as it ships.</sub>
